@@ -1,0 +1,29 @@
+{
+  "2026-12-04": {
+    "user_name": "Sara",
+    "daily_goal": 2000,
+    "meals": [
+      {
+        "meal_type": "Breakfast",
+        "food": "Oatmeal and banana",
+        "calories": 350.0,
+        "protein": 12.0
+      },
+      {
+        "meal_type": "Lunch",
+        "food": "Chicken biryani",
+        "calories": 650.0,
+        "protein": 35.0
+      },
+      {
+        "meal_type": "Snack",
+        "food": "Greek yogurt",
+        "calories": 150.0,
+        "protein": 10.0
+      }
+    ],
+    "total_calories": 1150.0,
+    "total_protein": 57.0,
+    "status": "Under Goal"
+  }
+}
